@@ -1,0 +1,17 @@
+{
+  "baseUrl": "http://localhost:3000",
+  "slugs": {
+    "2026-12-20": [
+      "bindal-dental",
+      "rameshwaram-smile",
+      "abhishek-dental",
+      "piyush-skin",
+      "max-dental",
+      "hashim-dental",
+      "prasant-ortho",
+      "ivory-dental",
+      "dental-wellness",
+      "prity-skin"
+    ]
+  }
+}
